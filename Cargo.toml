@@ -3,7 +3,8 @@ name = "libraw-sys"
 version = "0.22.3"
 edition = "2021"
 description = "LibRaw 0.22.3, built from source, with bindgen bindings"
-license = "LGPL-2.1-only OR CDDL-1.0"
+# MIT is this crate's own code; the rest is the LibRaw source in LibRaw/.
+license = "MIT AND (LGPL-2.1-only OR CDDL-1.0)"
 publish = false
 links = "raw"
 
