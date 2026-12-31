@@ -12,4 +12,6 @@ Replace `LibRaw/` with the new release's tree, leaving out `.git`, `doc`, `sampl
 
 ## License
 
-LibRaw is available under LGPL-2.1 or CDDL-1.0 (see `LibRaw/LICENSE.LGPL`, `LibRaw/LICENSE.CDDL` and `LibRaw/COPYRIGHT`), and so is this crate.
+The bindings (everything outside `LibRaw/`) are under the [MIT license](LICENSE).
+
+The LibRaw source in `LibRaw/` is not: it stays under LibRaw's own license, LGPL-2.1 or CDDL-1.0, whichever you choose (see `LibRaw/COPYRIGHT`, `LibRaw/LICENSE.LGPL` and `LibRaw/LICENSE.CDDL`). This crate compiles it in, so a program that uses the crate has to follow one of those too.
