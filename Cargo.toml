@@ -1,0 +1,15 @@
+[package]
+name = "libraw-sys"
+version = "0.22.3"
+edition = "2021"
+description = "LibRaw 0.22.3, built from source, with bindgen bindings"
+license = "LGPL-2.1-only OR CDDL-1.0"
+publish = false
+links = "raw"
+
+[dependencies]
+libc = "0.2"
+
+[build-dependencies]
+cc = { version = "1.2", features = ["parallel"] }
+bindgen = { version = "0.71", default-features = false, features = ["runtime"] }
